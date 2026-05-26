@@ -1,0 +1,7 @@
+openai
+jira
+python-dotenv
+pandas
+requests
+langchain
+tenacity
